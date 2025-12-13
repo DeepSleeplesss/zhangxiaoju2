@@ -1,12 +1,20 @@
 ---
-title: 你好，人，这里是野人小宇宙
+title: 欢迎来到野人小宇宙 - 金牌厨师张粉丝站
 date: 2025-07-07
+updated: 2025-12-13
+tags: [B站, 金牌厨师张, 粉丝站, 图片分享, 视频推荐]
+categories: [娱乐]
+description: 金牌厨师张的粉丝分享站，收集了UP主视频中的精彩瞬间和粉丝创作，为爱发电，分享快乐。
+keywords: [金牌厨师张, B站UP主, 粉丝站, 图片分享, 视频推荐, 野人小宇宙]
 ---
 
-# 欢迎来到野人的空间：[金牌厨师张！](https://space.bilibili.com/485306286?spm_id_from=333.1387.follow.user_card.click)
-为爱发电，照片选自野人视频的评论区，侵删，喜欢这些照片，可以点击照片，可直达野人评论区
+# 欢迎来到野人小宇宙
 
-## Quick Start
+这里是**金牌厨师张**的粉丝分享站！[点击访问UP主B站主页](https://space.bilibili.com/485306286)
+
+> 为爱发电，照片选自野人视频的评论区，侵删。喜欢这些照片，可以点击照片，直达野人评论区。
+
+## 图片画廊
 
 <div class="photo-gallery" style="display: flex; flex-wrap: wrap; gap: 10px;">
     <div class="photo-item" style="flex: 0 0 calc(50% - 5px);">

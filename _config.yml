@@ -4,16 +4,16 @@
 
 # Site
 title: 野人
-subtitle: ""
-description: ""
-keywords:
+subtitle: "睡不醒的慕的个人博客"
+description: "野人博客 - 分享技术、生活和思考的个人空间。专注于前端开发、技术探索和个人成长。"
+keywords: ["技术博客", "前端开发", "个人博客", "Hexo", "野人", "睡不醒的慕"]
 author: 睡不醒的慕
 language: zh-CN
-timezone: ""
+timezone: "Asia/Shanghai"
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://deepsleeplesss.github.io/zhangxiaoju2/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
